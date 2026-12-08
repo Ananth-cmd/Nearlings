@@ -41,6 +41,6 @@ curl -X POST http://localhost:8787/quests -H "Content-Type: application/json" \
 
 - `MODEL`: Groq model id, default `openai/gpt-oss-20b`. Use `openai/gpt-oss-120b` for richer quests.
 - `AI_BASE_URL`: any OpenAI-compatible endpoint.
-- `ALLOWED_ORIGINS`: comma-separated web origins, for example `https://<you>.github.io`. Capacitor app origins are always allowed.
+- `ALLOWED_ORIGINS`: comma-separated web origins, for example `https://ananth-cmd.github.io`. Capacitor app origins are always allowed.
 
 Free-tier limits change over time; check the Groq console and the Cloudflare dashboard.

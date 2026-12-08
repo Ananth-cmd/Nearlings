@@ -8,8 +8,8 @@
 ## Run in the browser
 
 ```bash
-git clone https://github.com/<you>/nearlings.git
-cd nearlings
+git clone https://github.com/Ananth-cmd/Nearlings.git
+cd Nearlings
 npm install
 npm run dev
 ```

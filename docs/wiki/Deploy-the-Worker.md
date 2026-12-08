@@ -13,6 +13,6 @@ npx wrangler deploy
 
 Paste the printed `https://nearlings.<you>.workers.dev` into **Me → Connections** (both fields), or set `VITE_QUEST_PROXY_URL` in `.env.local` before building.
 
-For the GitHub Pages demo, add a repository variable `QUEST_PROXY_URL` (Settings → Secrets and variables → Actions → Variables) and set `ALLOWED_ORIGINS` in `wrangler.toml` to `https://<you>.github.io`.
+For the GitHub Pages demo, add a repository variable `QUEST_PROXY_URL` (Settings → Secrets and variables → Actions → Variables) and set `ALLOWED_ORIGINS` in `wrangler.toml` to `https://ananth-cmd.github.io`.
 
 Routes, limits and local testing are documented in `worker/README.md`.

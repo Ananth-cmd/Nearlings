@@ -78,14 +78,14 @@ src/game/               Save state, progression maths, actions, buddy dialogue
 src/screens/            Onboarding, quest board, active quest, nearby, journal, me
 src/ui/                 Design-system pieces, feedback (WebAudio sounds, haptics), navigation
 worker/                 Cloudflare Worker: /quests proxy and /beacons board
-docs/wiki/              Wiki pages (copy into the GitHub wiki)
+docs/wiki/              Source of the GitHub wiki pages
 android/                Capacitor Android project
 tests/                  Vitest suites
 ```
 
 ## Documentation
 
-Full docs live in the [wiki](docs/wiki/Home.md): architecture, the AI quest engine, the 3D buddy and shaders, the design language, safety and privacy, research, and the roadmap.
+Full docs live in the [wiki](https://github.com/Ananth-cmd/Nearlings/wiki): architecture, the AI quest engine, the 3D buddy and shaders, the design language, safety and privacy, research, and the roadmap.
 
 ## Contributing
 
