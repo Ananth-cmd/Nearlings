@@ -1,0 +1,18 @@
+# Cloudflare Worker: quest proxy (keeps the Groq key off phones) + beacon board.
+# Setup steps: see worker/README.md
+name = "nearlings"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+
+[vars]
+# Model id on Groq. Change here if Groq retires it.
+MODEL = "openai/gpt-oss-20b"
+AI_BASE_URL = "https://api.groq.com/openai/v1"
+# Comma-separated list of allowed web origins, or * during development.
+ALLOWED_ORIGINS = "*"
+
+# Create with:  npx wrangler kv namespace create BEACONS
+# then paste the id below.
+[[kv_namespaces]]
+binding = "BEACONS"
+id = "REPLACE_WITH_YOUR_KV_ID"
